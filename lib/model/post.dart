@@ -6,6 +6,6 @@ class Post {
         int likes;
         String hashtags;
 
-        Post({this.profilePic, this.username, this.imageUrl, this.caption, this.likes, this.hashtags});
+        Post({required this.profilePic, required this.username, required this.imageUrl, required this.caption, required this.likes, required this.hashtags});
 
 }

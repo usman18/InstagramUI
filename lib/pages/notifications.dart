@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class NotificationsPage extends StatelessWidget {
+  const NotificationsPage({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return Container(
-            child: Center(child: Text('Yet to be constructed')),
-    );
+    return Center(child: Text('Yet to be constructed'));
   }
 }

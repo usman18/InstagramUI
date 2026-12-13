@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class UserProfile extends StatelessWidget {
+  const UserProfile({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return Container(
-            child: Center(child: Text('Yet to be constructed')),
-    );
+    return Center(child: Text('Yet to be constructed'));
   }
 }
